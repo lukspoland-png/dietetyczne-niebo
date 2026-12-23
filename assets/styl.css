@@ -257,6 +257,13 @@ nav#menu{display:flex;align-items:center;gap:.8rem}
   .dolny{display:grid;grid-template-columns:1fr 1.25fr;gap:.5rem;position:fixed;inset:auto 0 0;z-index:40;background:#fff;padding:.5rem .7rem calc(.5rem + env(safe-area-inset-bottom));box-shadow:0 -8px 24px -10px #0b3a6b59}
   .dolny a{display:flex;align-items:center;justify-content:center;gap:.5em;min-height:3.1rem;border-radius:99px;font:600 1.08rem var(--nagl);text-decoration:none;background:var(--mgla-2);color:var(--granat)} .dolny a:last-child{background:var(--akcja);color:#fff}
 }
+/* dwa gabinety obok siebie: wspólne wiersze, więc godziny i przyciski są na równej wysokości */
+@media (min-width:760px){
+  .gabinety,.rez{row-gap:0;align-items:stretch}
+  .gab,.rez .oblok-d{display:grid;grid-template-rows:subgrid;row-gap:0;align-content:start;justify-items:stretch}
+  .gab{grid-row:span 5} .rez .oblok-d{grid-row:span 4}
+  .gab .linki{align-content:flex-start} .rez .oblok-d>.btn{justify-self:center;align-self:start}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }

@@ -210,6 +210,9 @@ nav#menu{display:flex;align-items:center;gap:.8rem}
 .rez{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;max-width:900px;margin:0 auto} .oblok-d{padding:1.6rem 2rem 2.6rem} .oblok-d h2{margin-bottom:.4em;font-size:2.2rem} .oblok-d{isolation:isolate}
 .rez-tel{text-align:center;margin-top:5rem} .rez-tel h2{font-size:1.7rem;margin-bottom:.3em}
 
+.kto{display:flex;align-items:center;gap:1rem;margin-bottom:1.1rem;line-height:1.35;text-align:left} .kto img{width:76px;height:76px;flex:none} .kto a,.kto b{font:600 1.25rem/1.3 var(--nagl)} .kto b{color:var(--atrament)} .oblok-d .kto{justify-content:center}
+.proza .gdzie{color:var(--atrament);font-weight:600}
+
 /* powiększanie zdjęć */
 .foto{border:0;padding:0;background:none;max-width:100vw;max-height:100dvh;margin:auto;text-align:center;overflow:visible} .foto::backdrop{background:#06294ff2}
 .foto img{max-width:94vw;max-height:80dvh;width:auto;border-radius:1.6rem;margin:auto} .foto p{color:#fff;margin:.8rem 1rem} .foto div{display:flex;gap:.7rem;justify-content:center}

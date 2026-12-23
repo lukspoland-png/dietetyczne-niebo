@@ -60,3 +60,6 @@
 
 // rok w podpisie na dole strony
 { const rok = document.getElementById('rok'); if (rok) rok.textContent = new Date().getFullYear(); }
+
+// płynne przewijanie dopiero po wczytaniu strony i czcionek, inaczej wejście z kotwicą trafia obok celu
+addEventListener('load', () => document.fonts.ready.then(() => setTimeout(() => document.documentElement.classList.add('plynnie'), 300)));

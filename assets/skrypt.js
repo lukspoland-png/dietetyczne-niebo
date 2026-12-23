@@ -57,3 +57,6 @@
     d.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') pokaz(i - 1); if (e.key === 'ArrowRight') pokaz(i + 1); });
   }
 })();
+
+// rok w podpisie na dole strony
+{ const rok = document.getElementById('rok'); if (rok) rok.textContent = new Date().getFullYear(); }

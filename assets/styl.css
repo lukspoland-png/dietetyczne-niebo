@@ -224,6 +224,7 @@ nav#menu{display:flex;align-items:center;gap:.8rem}
 .stopka-w{background:#bfe4fa;margin-top:-1px;padding:1.5rem 0 1.5rem} .stopka-w>.kont:first-child{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
 .stopka a{color:inherit} .stopka h2{font-size:1.35rem;margin-bottom:.6em} .st-gl img{width:120px;margin-bottom:1rem} .st-tel{font:700 1.8rem var(--nagl);text-decoration:none}
 .stopka li{padding:.18rem 0} .st-dol{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid #0934643d} .st-dol p{margin:0}
+.podpis{margin-block:1rem 0;text-align:center} .podpis a{display:inline-block;padding:.6rem .3rem;font-weight:700}
 .stop-chmury{min-height:2.75rem;padding:0 1.1rem;border-radius:99px;border:1.5px solid var(--granat);background:none;color:var(--granat);font:500 1rem var(--nagl);cursor:pointer} .stop-chmury:hover{background:#ffffff80}
 .foto :focus-visible{outline-color:#fff;box-shadow:0 0 0 3px var(--atrament)}
 .dolny{display:none}
